@@ -32,4 +32,13 @@ This is where the EDR comes in. In our analogy, the EDR is the team of security 
 
 If something seems wrong, the officers can step in directly or alert airport management with a complete account of what happened.  
 
-In the same way, an AV can catch basic threats, but advanced threats that slip past standard detection need an EDR. Unlike an antivirus's basic signature-based detection, an EDR continuously monitors and records endpoint behavior. It also gives organization-wide visibility: if a suspicious file is found on one endpoint, the EDR can check for it across all other endpoints too.
+In the same way, an AV can catch basic threats, but advanced threats that slip past standard detection need an EDR. Unlike an antivirus's basic signature-based detection, an EDR continuously monitors and records endpoint behavior. It also gives organization-wide visibility: if a suspicious file is found on one endpoint, the EDR can check for it across all other endpoints too.  
+
+To see the difference in practice, let's walk through an advanced attack step by step and compare how an AV and an EDR respond at each stage.
+
+- **Step 1**: A user receives a phishing email containing a Word document with a malicious macro (VBA script)
+- **Step 2**: The user downloads and opens the document
+- **Step 3**: The macro executes silently and spawns PowerShell
+- **Step 4**: The macro runs an obfuscated PowerShell command to download a sophisticated second-stage payload
+- **Step 5**: The payload is injected into a legitimate svchost.exe process
+- **Step 6**: The attacker gains remote access to the system
