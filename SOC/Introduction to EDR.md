@@ -57,3 +57,10 @@ To see the difference in practice, let's walk through an advanced attack step by
 
 > **Note**: Some modern AVs may have more enhanced visibility and detection. However, an EDR is ahead as it levels up the detection and response in an endpoint.  
 
+## How EDR Works?
+
+<img width="1690" height="775" alt="image" src="https://github.com/user-attachments/assets/f70817b1-2559-45ca-8b4b-83567f482236" />
+
+### Agents
+
+Multiple endpoints can be integrated with an EDR and managed through a centralized console. To make this possible, EDR agents must be deployed on each of those endpoints. These agents are also called sensors, and they act as the eyes and ears of the EDR. Their job is to sit on the endpoint and monitor all activity, sending detailed information about it to the central EDR console in real time. Agents can also perform basic signature-based and behavior-based detections on their own and forward the results to the console, which then triggers alerts.
