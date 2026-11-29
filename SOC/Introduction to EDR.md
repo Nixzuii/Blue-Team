@@ -102,3 +102,6 @@ Based on the telemetry received from endpoints, EDR applies several advanced det
 - **IOC Matching**: EDRs integrate closely with threat intelligence feeds. Apart from zero-day attacks, most attacks have indicators published in these feeds, and EDR flags any activity that matches a known IOC.
 
   **Example**: A user downloads a file that drops an executable commonly used in a specific attack. The executable's hash is matched against the threat intelligence feed and instantly flagged.
+- **MITRE ATT&CK Mapping**: Activity flagged by EDR is not just labeled malicious or suspicious. It is also mapped to the MITRE tactic and technique (attack stage) it represents, which is very helpful for analysts.
+
+  **Example**: If EDR flags the creation of a scheduled task, it will likely map it to Tactic: Persistence and Technique: Scheduled Task/Job.
