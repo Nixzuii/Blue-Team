@@ -19,3 +19,15 @@ EDR's detection capabilities outperform those of traditional security tools. It 
 EDR also gives analysts the ability to act on the threats it detects, and these actions can be performed on any endpoint directly from the central EDR console. Imagine receiving a detection that tells you exactly when, where, and what happened, and then having to choose the best response. Depending on the situation, you might isolate an entire endpoint, terminate a malicious process, or quarantine suspicious files. You can also connect to the host remotely and run commands yourself. All of this can be done without leaving the EDR console.
 
 ## Why do we need EDR when we already have an Antivirus (AV) on the endpoints?
+
+Both AV and EDR aim to protect the endpoint they are installed on, but they differ in the depth of protection they offer. Imagine an airport as the endpoint that needs protecting. One layer of defense is the immigration check, where passports are verified as people arrive. This check (the AV) compares each passport against a database of known criminals, and if there is a match, the person is stopped and caught. It sounds like solid protection, doesn't it?  
+
+But what if someone with no criminal record, who looks completely harmless, tries to enter? The immigration check lets them through. And what if that person is actually a professional thief trained to slip past basic security? Now the airport has a threat inside that nobody has detected.
+
+This is where the EDR comes in. In our analogy, the EDR is the team of security officers stationed inside the airport (the endpoint), constantly watching the CCTV cameras and motion sensors. Compared with the immigration check (AV), these officers (EDR) add a much deeper layer of protection. Even if someone gets past immigration, the officers keep observing what they do, asking questions like:
+
+- Are they wandering near restricted areas?
+- Is their behaviour suspicious?
+- Are they leaving their bags unattended?
+
+If something seems wrong, the officers can step in directly or alert airport management with a complete account of what happened.
