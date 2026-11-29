@@ -84,3 +84,5 @@ EDR agents collect various types of data from their endpoints and push it to the
 - **Process Executions and Terminations**: EDR tracks all running and idle processes, which helps identify suspicious parent-child process relationships, suspicious executables initiating a process, malware payloads, and more.
 - **Network Connections**: All network connections of an endpoint are monitored, which helps identify connections to a C2 server, unusual port usage, data exfiltration, and lateral movement within the network.
 - **Command Line Activity**: EDR captures commands executed in CMD, PowerShell, and similar tools, which helps identify malicious commands and obfuscated PowerShell scripts that traditional antivirus often misses.
+- **File and Folder Modification**: Threat actors modify files and folders during data staging, ransomware execution, and malicious file dropping, and EDR tracks these changes.
+- **Registry Modifications**: The registry is a goldmine of configuration information in a Windows system. Many registry changes occur during malicious activity, and EDR monitors most of them. 
