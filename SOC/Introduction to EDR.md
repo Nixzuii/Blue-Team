@@ -50,3 +50,10 @@ To see the difference in practice, let's walk through an advanced attack step by
 | Step 1 | Does nothing if the downloaded file has no previous signature in the database | Logs the file download activity and monitors it |
 | Step 2 | Does nothing upon the opening of the document since winword.exe is a legitimate utility | Records the execution of winword.exe and keeps monitoring |
 | Step 3 | Does nothing if the executed macro has no previous signature | Detects and flags the macro execution due to the unusual parent-child relationship of winword.exe and PowerShell.exe processes |
+| Step 4 | Typically, AVs will not detect obfuscated PowerShell scripts | Flags the obfuscated script execution |
+| Step 5 | Will not flag malicious injection into svchost.exe since it does not monitor the memory injections | Detects Process Injection in svchost.exe |
+| Step 6 | Lacks Network Level Visibility | Flags the unexpected behaviour of svchost.exe, making an outbound connection |
+| Final Action | May be marked as clean | Generates an alert with the full attack chain and enables the analyst to take actions from within the EDR |
+
+> **Note**: Some modern AVs may have more enhanced visibility and detection. However, an EDR is ahead as it levels up the detection and response in an endpoint.  
+
