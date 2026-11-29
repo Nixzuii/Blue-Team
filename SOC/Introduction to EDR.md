@@ -88,3 +88,10 @@ EDR agents collect various types of data from their endpoints and push it to the
 - **Registry Modifications**: The registry is a goldmine of configuration information in a Windows system. Many registry changes occur during malicious activity, and EDR monitors most of them. 
 
 EDR collects far more than this from an endpoint, and it applies complex logic and machine learning algorithms to assess the activity. Advanced threats keep most of their actions stealthy and often rely on legitimate utilities during execution. Individually, these actions may look harmless, but detailed telemetry reveals a different story when they are viewed together. This telemetry not only helps the EDR detect advanced threats and judge the legitimacy of activities more accurately, but also supports analysts during investigations, allowing them to understand the full chain of events, identify the root cause, and reconstruct the attack timeline.
+
+## Detection and Response Capabilities
+
+Based on the telemetry received from endpoints, EDR applies several advanced detection techniques to the data. Some of these include:
+
+- **Behavioral Detection**: Instead of only matching signatures against known threats, EDR observes the complete behavior of a file. Advanced threats craft their malware to look clean and abuse legitimate processes to carry out attacks, but EDR catches the behavior.
+  **Example**: winword.exe spawning PowerShell.exe is flagged because a Word document launching PowerShell is an unusual parent-child relationship.
