@@ -93,5 +93,5 @@ EDR collects far more than this from an endpoint, and it applies complex logic a
 
 Based on the telemetry received from endpoints, EDR applies several advanced detection techniques to the data. Some of these include:
 
-- **Behavioral Detection**: Instead of only matching signatures against known threats, EDR observes the complete behavior of a file. Advanced threats craft their malware to look clean and abuse legitimate processes to carry out attacks, but EDR catches the behavior.
+- **Behavioral Detection**: Instead of only matching signatures against known threats, EDR observes the complete behavior of a file. Advanced threats craft their malware to look clean and abuse legitimate processes to carry out attacks, but EDR catches the behavior.  
   **Example**: winword.exe spawning PowerShell.exe is flagged because a Word document launching PowerShell is an unusual parent-child relationship.
