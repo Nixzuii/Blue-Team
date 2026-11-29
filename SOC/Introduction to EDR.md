@@ -68,3 +68,7 @@ Multiple endpoints can be integrated with an EDR and managed through a centraliz
 ### EDR Console
 
 The detailed data sent by the EDR agents is correlated and analyzed using complex logic and machine learning algorithms, and it is matched against threat intelligence. The console acts like the brain of the EDR, connecting all the dots. When those dots come together to form a pattern of malicious activity, the result is a detection, commonly called an alert.
+
+### What happens after detection?
+
+When a detection is raised, it is the SOC analyst's responsibility to acknowledge the alert and prioritize it. The EDR makes prioritization easier by assigning a severity to every alert (Critical, High, Medium, Low, or Informational), and the alerts with the highest severity are investigated first. To investigate, the analyst clicks the alert and sees all the details of the detection, including executed files and processes, network connection attempts, registry modifications, and more. Using this data and their own expertise, the analyst first determines whether the alert is a false positive or a true positive. If it is a true positive, the analyst can take response actions directly from within the EDR console.
