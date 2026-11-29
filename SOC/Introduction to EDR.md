@@ -6,14 +6,16 @@ EDR has three main features, which can also be referred to as the three pillars 
 
 <img width="1639" height="883" alt="image" src="https://github.com/user-attachments/assets/005dc77f-d398-4b1d-8a7f-0676cb3cdfa4" />
 
-## 1. Visibility
+### 1. Visibility
 
 Effective analysis depends heavily on how much visibility the analyst has into endpoint activity, and this is one of the features that sets EDR apart from other endpoint security solutions. EDR offers an impressive depth of visibility. It gathers detailed telemetry from endpoints, including process activity, registry changes, file and folder modifications, user actions, and more. This data is then presented to the analyst in a clear, structured format. Analysts can view the full process tree along with a complete timeline of the sequence of actions. They can also access the historical data of any endpoint for threat hunting or other investigative purposes. As a result, every detection in EDR comes with full context.
 
-## 2. Detection
+### 2. Detection
 
 EDR's detection capabilities outperform those of traditional security tools. It combines signature-based detection with behavior-based detection, which catches suspicious activity such as unexpected user actions. Using modern machine learning, it learns what normal behavior looks like and immediately flags any deviation from that baseline. It can also detect fileless malware that operates solely in memory. In addition, it lets security teams add their own custom IOCs (Indicators of Compromise) to strengthen threat detection.
 
-## 3. Response
+### 3. Response
 
 EDR also gives analysts the ability to act on the threats it detects, and these actions can be performed on any endpoint directly from the central EDR console. Imagine receiving a detection that tells you exactly when, where, and what happened, and then having to choose the best response. Depending on the situation, you might isolate an entire endpoint, terminate a malicious process, or quarantine suspicious files. You can also connect to the host remotely and run commands yourself. All of this can be done without leaving the EDR console.
+
+## Why do we need EDR when we already have an Antivirus (AV) on the endpoints?
