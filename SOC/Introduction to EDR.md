@@ -105,3 +105,6 @@ Based on the telemetry received from endpoints, EDR applies several advanced det
 - **MITRE ATT&CK Mapping**: Activity flagged by EDR is not just labeled malicious or suspicious. It is also mapped to the MITRE tactic and technique (attack stage) it represents, which is very helpful for analysts.
 
   **Example**: If EDR flags the creation of a scheduled task, it will likely map it to Tactic: Persistence and Technique: Scheduled Task/Job.
+- **Machine Learning Algorithms**: Advanced threat actors try to evade defenses as much as possible, and their activity can sometimes bypass other detection techniques. Modern EDRs use machine learning models trained on large datasets of normal and malicious behavior, which can detect complex attack patterns.
+
+  **Example**: In attacks where individual actions are not inherently malicious, the model recognizes the whole chain of activity as malicious. Fileless attacks and multi-stage intrusions are often caught this way.
