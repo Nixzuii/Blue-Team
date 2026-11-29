@@ -64,3 +64,7 @@ To see the difference in practice, let's walk through an advanced attack step by
 ### Agents
 
 Multiple endpoints can be integrated with an EDR and managed through a centralized console. To make this possible, EDR agents must be deployed on each of those endpoints. These agents are also called sensors, and they act as the eyes and ears of the EDR. Their job is to sit on the endpoint and monitor all activity, sending detailed information about it to the central EDR console in real time. Agents can also perform basic signature-based and behavior-based detections on their own and forward the results to the console, which then triggers alerts.
+
+### EDR Console
+
+The detailed data sent by the EDR agents is correlated and analyzed using complex logic and machine learning algorithms, and it is matched against threat intelligence. The console acts like the brain of the EDR, connecting all the dots. When those dots come together to form a pattern of malicious activity, the result is a detection, commonly called an alert.
