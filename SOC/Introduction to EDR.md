@@ -42,3 +42,9 @@ To see the difference in practice, let's walk through an advanced attack step by
 - **Step 4**: The macro runs an obfuscated PowerShell command to download a sophisticated second-stage payload
 - **Step 5**: The payload is injected into a legitimate svchost.exe process
 - **Step 6**: The attacker gains remote access to the system
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/45530215-f0e6-4b9b-b4f0-3d11588f5166" />
+
+| Attack Steps | AV's Response | EDR's Response |
+| :--- | :--- | :--- |
+| Step 1 | Does nothing if the downloaded file has no previous signature in the database | Logs the file download activity and monitors it |
