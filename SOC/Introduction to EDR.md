@@ -91,6 +91,8 @@ EDR collects far more than this from an endpoint, and it applies complex logic a
 
 ## Detection and Response Capabilities
 
+### Detection
+
 Based on the telemetry received from endpoints, EDR applies several advanced detection techniques to the data. Some of these include:
 
 - **Behavioral Detection**: Instead of only matching signatures against known threats, EDR observes the complete behavior of a file. Advanced threats craft their malware to look clean and abuse legitimate processes to carry out attacks, but EDR catches the behavior.  
@@ -103,3 +105,19 @@ Based on the telemetry received from endpoints, EDR applies several advanced det
   **Example**: If EDR flags the creation of a scheduled task, it will likely map it to Tactic: Persistence and Technique: Scheduled Task/Job.
 - **Machine Learning Algorithms**: Advanced threat actors try to evade defenses as much as possible, and their activity can sometimes bypass other detection techniques. Modern EDRs use machine learning models trained on large datasets of normal and malicious behavior, which can detect complex attack patterns.  
   **Example**: In attacks where individual actions are not inherently malicious, the model recognizes the whole chain of activity as malicious. Fileless attacks and multi-stage intrusions are often caught this way.
+
+### Response
+
+EDR offers both automated and manual responses. Policies can be created to automatically block known malicious behaviors, while manual response gives analysts a much wider range of capabilities. Some of these are discussed below.
+
+- **Isolate Host**: When malicious activity is detected on an endpoint, EDR can isolate that endpoint from the network. This is a very effective way to contain an attack, since most attacks start on a single endpoint and then move laterally to compromise the wider network. Isolating the infected endpoint in time can prevent this.
+- **Terminate Process**: Not every incident calls for host isolation. Some hosts run core business operations, and isolating them could cause more damage than the malicious activity itself. In such cases, terminating the offending process is often enough to neutralize the threat. Analysts can terminate any process at any time, but this action should be taken carefully, since ending a legitimate process can disrupt the endpoint.
+- **Quarantine**: If a malicious file lands on an endpoint, it can be quarantined, meaning it is moved to an isolated location where it cannot be executed. Analysts can then review the file and decide whether to restore or permanently delete it.
+- **Remote Access**: Analysts can remotely access the shell of any endpoint. This is often used when EDR's built-in response options are not enough to handle a specific activity. Remote access gives deeper visibility into the system and allows analysts to take custom actions, run scripts, or collect the data they need from the host.
+- **Artifacts Collection**: Analysts sometimes need to extract data from endpoints for detailed forensic investigation or for legal reporting. EDR lets them collect important artifacts without physically accessing the device. The most commonly collected artifacts include:
+  - Memory dumps
+  - Event logs
+  - Contents of specific folders
+  - Registry hives
+ 
+The detection and response capabilities of EDR solutions go well beyond those of traditional endpoint protection, and modern EDRs continue to introduce more advanced detection techniques.
