@@ -9,3 +9,7 @@ EDR has three main features, which can also be referred to as the three pillars 
 ## 1. Visibility
 
 Effective analysis depends heavily on how much visibility the analyst has into endpoint activity, and this is one of the features that sets EDR apart from other endpoint security solutions. EDR offers an impressive depth of visibility. It gathers detailed telemetry from endpoints, including process activity, registry changes, file and folder modifications, user actions, and more. This data is then presented to the analyst in a clear, structured format. Analysts can view the full process tree along with a complete timeline of the sequence of actions. They can also access the historical data of any endpoint for threat hunting or other investigative purposes. As a result, every detection in EDR comes with full context.
+
+## 2. Detection
+
+EDR's detection capabilities outperform those of traditional security tools. It combines signature-based detection with behavior-based detection, which catches suspicious activity such as unexpected user actions. Using modern machine learning, it learns what normal behavior looks like and immediately flags any deviation from that baseline. It can also detect fileless malware that operates solely in memory. In addition, it lets security teams add their own custom IOCs (Indicators of Compromise) to strengthen threat detection.
