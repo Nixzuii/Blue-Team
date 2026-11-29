@@ -76,3 +76,11 @@ When a detection is raised, it is the SOC analyst's responsibility to acknowledg
 ### EDR with Other Tools
 
 As a SOC analyst, it is important to understand that although a standalone EDR provides enough information to detect and respond to threats on an endpoint, it works alongside other security solutions as part of a larger security ecosystem. A typical network includes firewalls, DLP tools, email security gateways, IAM systems, EDRs, and other solutions, each protecting a different component of the environment. To reduce effort and improve efficiency, these solutions are integrated with a SIEM, which becomes the central point of investigation for analysts.
+
+## What is Telemetry
+
+EDR agents collect various types of data from their endpoints and push it to the EDR console. This data is known as telemetry. Telemetry acts as the black box of an endpoint, holding everything needed for detection and investigation. Endpoints are constantly busy, and most of that activity is legitimate, which makes it hard to tell regular behavior from malicious behavior. The more data collected, the better the judgments that can be made. This is why EDR gathers detailed telemetry from endpoints. Here is a brief look at some of what it collects:
+
+- **Process Executions and Terminations**: EDR tracks all running and idle processes, which helps identify suspicious parent-child process relationships, suspicious executables initiating a process, malware payloads, and more.
+- **Network Connections**: All network connections of an endpoint are monitored, which helps identify connections to a C2 server, unusual port usage, data exfiltration, and lateral movement within the network.
+- **Command Line Activity**: EDR captures commands executed in CMD, PowerShell, and similar tools, which helps identify malicious commands and obfuscated PowerShell scripts that traditional antivirus often misses.
