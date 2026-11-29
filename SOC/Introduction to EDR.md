@@ -72,3 +72,7 @@ The detailed data sent by the EDR agents is correlated and analyzed using comple
 ### What happens after detection?
 
 When a detection is raised, it is the SOC analyst's responsibility to acknowledge the alert and prioritize it. The EDR makes prioritization easier by assigning a severity to every alert (Critical, High, Medium, Low, or Informational), and the alerts with the highest severity are investigated first. To investigate, the analyst clicks the alert and sees all the details of the detection, including executed files and processes, network connection attempts, registry modifications, and more. Using this data and their own expertise, the analyst first determines whether the alert is a false positive or a true positive. If it is a true positive, the analyst can take response actions directly from within the EDR console.
+
+### EDR with Other Tools
+
+As a SOC analyst, it is important to understand that although a standalone EDR provides enough information to detect and respond to threats on an endpoint, it works alongside other security solutions as part of a larger security ecosystem. A typical network includes firewalls, DLP tools, email security gateways, IAM systems, EDRs, and other solutions, each protecting a different component of the environment. To reduce effort and improve efficiency, these solutions are integrated with a SIEM, which becomes the central point of investigation for analysts.
