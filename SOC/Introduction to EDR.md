@@ -30,4 +30,6 @@ This is where the EDR comes in. In our analogy, the EDR is the team of security 
 - Is their behaviour suspicious?
 - Are they leaving their bags unattended?
 
-If something seems wrong, the officers can step in directly or alert airport management with a complete account of what happened.
+If something seems wrong, the officers can step in directly or alert airport management with a complete account of what happened.  
+
+In the same way, an AV can catch basic threats, but advanced threats that slip past standard detection need an EDR. Unlike an antivirus's basic signature-based detection, an EDR continuously monitors and records endpoint behavior. It also gives organization-wide visibility: if a suspicious file is found on one endpoint, the EDR can check for it across all other endpoints too.
