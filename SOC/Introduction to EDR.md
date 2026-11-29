@@ -94,17 +94,12 @@ EDR collects far more than this from an endpoint, and it applies complex logic a
 Based on the telemetry received from endpoints, EDR applies several advanced detection techniques to the data. Some of these include:
 
 - **Behavioral Detection**: Instead of only matching signatures against known threats, EDR observes the complete behavior of a file. Advanced threats craft their malware to look clean and abuse legitimate processes to carry out attacks, but EDR catches the behavior.
-
   **Example**: winword.exe spawning PowerShell.exe is flagged because a Word document launching PowerShell is an unusual parent-child relationship.
 - **Anomaly Detection**: Over time, EDR learns the baseline behavior of each endpoint and flags any activity that deviates from it. Malicious activity almost always pushes an endpoint away from its normal behavior, and EDR picks this up. This can occasionally produce false positives, but the full context EDR provides helps analysts judge whether an activity is legitimate.
-
   **Example**: A process modifies an auto-start registry key on an endpoint where this is not normal behavior.
 - **IOC Matching**: EDRs integrate closely with threat intelligence feeds. Apart from zero-day attacks, most attacks have indicators published in these feeds, and EDR flags any activity that matches a known IOC.
-
   **Example**: A user downloads a file that drops an executable commonly used in a specific attack. The executable's hash is matched against the threat intelligence feed and instantly flagged.
 - **MITRE ATT&CK Mapping**: Activity flagged by EDR is not just labeled malicious or suspicious. It is also mapped to the MITRE tactic and technique (attack stage) it represents, which is very helpful for analysts.
-
   **Example**: If EDR flags the creation of a scheduled task, it will likely map it to Tactic: Persistence and Technique: Scheduled Task/Job.
 - **Machine Learning Algorithms**: Advanced threat actors try to evade defenses as much as possible, and their activity can sometimes bypass other detection techniques. Modern EDRs use machine learning models trained on large datasets of normal and malicious behavior, which can detect complex attack patterns.
-
   **Example**: In attacks where individual actions are not inherently malicious, the model recognizes the whole chain of activity as malicious. Fileless attacks and multi-stage intrusions are often caught this way.
