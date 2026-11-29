@@ -13,3 +13,7 @@ Effective analysis depends heavily on how much visibility the analyst has into e
 ## 2. Detection
 
 EDR's detection capabilities outperform those of traditional security tools. It combines signature-based detection with behavior-based detection, which catches suspicious activity such as unexpected user actions. Using modern machine learning, it learns what normal behavior looks like and immediately flags any deviation from that baseline. It can also detect fileless malware that operates solely in memory. In addition, it lets security teams add their own custom IOCs (Indicators of Compromise) to strengthen threat detection.
+
+## 3. Response
+
+EDR also gives analysts the ability to act on the threats it detects, and these actions can be performed on any endpoint directly from the central EDR console. Imagine receiving a detection that tells you exactly when, where, and what happened, and then having to choose the best response. Depending on the situation, you might isolate an entire endpoint, terminate a malicious process, or quarantine suspicious files. You can also connect to the host remotely and run commands yourself. All of this can be done without leaving the EDR console.
