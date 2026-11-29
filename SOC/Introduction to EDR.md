@@ -95,5 +95,5 @@ Based on the telemetry received from endpoints, EDR applies several advanced det
 
 - **Behavioral Detection**: Instead of only matching signatures against known threats, EDR observes the complete behavior of a file. Advanced threats craft their malware to look clean and abuse legitimate processes to carry out attacks, but EDR catches the behavior.  
   **Example**: winword.exe spawning PowerShell.exe is flagged because a Word document launching PowerShell is an unusual parent-child relationship.
-- **Anomaly Detection**: Over time, EDR learns the baseline behavior of each endpoint and flags any activity that deviates from it. Malicious activity almost always pushes an endpoint away from its normal behavior, and EDR picks this up. This can occasionally produce false positives, but the full context EDR provides helps analysts judge whether an activity is legitimate.
+- **Anomaly Detection**: Over time, EDR learns the baseline behavior of each endpoint and flags any activity that deviates from it. Malicious activity almost always pushes an endpoint away from its normal behavior, and EDR picks this up. This can occasionally produce false positives, but the full context EDR provides helps analysts judge whether an activity is legitimate.  
   **Example**: A process modifies an auto-start registry key on an endpoint where this is not normal behavior.
