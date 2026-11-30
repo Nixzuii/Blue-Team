@@ -48,3 +48,13 @@ A **SIEM** not only solves the issues discussed in the previous task but also ad
   - The system makes an outbound network connection
  
 Assessed individually, these activities look fine, but the SIEM correlates them and can point to potential data exfiltration resulting from compromised VPN credentials.
+
+- **Real-time Alerting**: SIEM detects malicious activity based on the rules it contains. Many rules come by default, and analysts can also write new detection rules to match their requirements and improve future detections. When the conditions of a rule are met, an alert is triggered and the analysts are notified, after which they can investigate the alert within the SIEM platform.
+- **Dashboards and Reporting**: Dashboards are among the most important components of a SIEM. After the data has been normalized and ingested, the SIEM presents a summary of the analysis as actionable insights through multiple dashboards. Each SIEM comes with some default dashboards and lets you create custom ones. Some of the information commonly found on a dashboard includes:
+  - Alert highlights
+  - System notifications
+  - Health alerts
+  - List of failed login attempts
+  - Count of events ingested
+  - Rules triggered
+  - Top domains visited
