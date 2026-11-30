@@ -110,3 +110,24 @@ All of these logs hold a wealth of information and can help identify security is
 2. **Syslog**: Syslog is a widely used protocol for collecting data from systems such as web servers and databases and sending it in real time to a centralized destination.
 3. **Manual Upload**: Some SIEM solutions, such as Splunk and ELK, allow users to ingest offline data for quick analysis. Once ingested, the data is normalized and made available for analysis.
 4. **Port Forwarding**: A SIEM can also be configured to listen on a specific port, and the endpoints then send their data to the SIEM instance on that port. 
+
+## Behind the Triggered Alerts
+
+SIEM detects threats by correlating logs from log sources and triggering alerts. Now let's look at the logic behind these detections.
+
+### Detection Rules
+
+A SIEM uses detection rules to catch threats. These rules play an important role in detecting threats in time, so analysts can act quickly. A detection rule is essentially a logical expression that triggers an alert when its conditions are met. A few examples:
+
+- If a user has five failed login attempts within 10 seconds, raise an alert for `Multiple Failed Login Attempts`
+- If a login succeeds after multiple failed attempts, raise an alert for `Successful Login After Multiple Failed Attempts`
+- Alert every time a user plugs in a USB device (useful when USB use is restricted by company policy)
+- If outbound traffic exceeds 25 MB, raise an alert for a potential data exfiltration attempt (the threshold usually depends on company policy)
+
+### How Is a Detection Rule Created?
+
+To explain how a rule works, consider the following event log use cases.
+
+- **Use Case 1: Event log clearing**: Adversaries often delete logs during the post-exploitation phase to cover their tracks. Event ID 104 is logged every time a user clears the event logs, so a rule can be built on it:    
+
+  *Rule*: If the log source is WinEventLog AND the Event ID is 104, trigger an alert Event Log Cleared
