@@ -71,3 +71,22 @@ Windows records every event, and these events can be viewed through the Event Vi
 
 <img width="1914" height="1078" alt="image" src="https://github.com/user-attachments/assets/9abc8d50-06b6-401c-9167-7c4cf1340d9d" />
 
+### Linux Machine
+
+Linux stores logs for events, errors, warnings, and more. These logs are then ingested into a SIEM for continuous monitoring. Some common locations where Linux stores logs are:
+
+- /var/log/httpd: Contains HTTP request and response logs as well as error logs.
+- /var/log/cron: Stores events related to cron jobs.
+- /var/log/auth.log and /var/log/secure: Store authentication-related logs.
+- /var/log/kern: Stores kernel-related events.
+
+Here is a sample of a cron log:
+
+```bash
+May 28 13:04:20 ebr crond[2843]: /usr/sbin/crond 4.4 dillon's cron daemon, started with loglevel notice
+May 28 13:04:20 ebr crond[2843]: no timestamp found (user root job sys-hourly)
+May 28 13:04:20 ebr crond[2843]: no timestamp found (user root job sys-daily) 
+May 28 13:04:20 ebr crond[2843]: no timestamp found (user root job sys-weekly) 
+May 28 13:04:20 ebr crond[2843]: no timestamp found (user root job sys-monthly
+Jun 13 07:46:22 ebr crond[3592]: unable to exec /usr/sbin/sendmail: cron output for user root job sys-daily to /dev/null
+```
