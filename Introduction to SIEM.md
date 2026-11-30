@@ -134,6 +134,6 @@ To explain how a rule works, consider the following event log use cases.
 - **Use Case 2: The `whoami` command**: Adversaries commonly run commands like `whoami` after exploitation or privilege escalation. The following fields are useful for this rule:
   - Log source: The source capturing the event logs
   - Event ID: The ID associated with process execution. Here, Event ID 4688 is the right choice.
-  - **NewProcessName**: The process name to look for
+  - **NewProcessName**: The process name to look for    
   If the log source is WinEventLog AND the EventCode is 4688 AND the NewProcessName contains `whoami`, trigger an alert `WHOAMI Command Execution Detected`    
   As discussed in the previous task, field-value pairs are important. Detection rules watch the values of specific fields to decide when to trigger, which is why ingesting normalized logs matters.
