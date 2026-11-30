@@ -99,3 +99,14 @@ It is important to monitor all requests and responses going in and out of a web 
 192.168.21.200 - - [21/March/2022:10:17:10 -0300] "GET /cgi-bin/try/ HTTP/1.0" 200 3395 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/98.0.4758.102 Safari/537.36"
 127.0.0.1 - - [21/March/2022:10:22:04 -0300] "GET / HTTP/1.0" 200 2216 "-" "curl/7.68.0"
 ```
+
+<img width="850" height="561" alt="image" src="https://github.com/user-attachments/assets/ec2af6ba-d59d-4049-b703-8447992fc35a" />
+
+## Log Ingestion
+
+All of these logs hold a wealth of information and can help identify security issues. Each SIEM solution has its own way of ingesting logs. Some common methods are explained below:
+
+1. **Agent / Forwarder**: SIEM solutions provide a lightweight tool called an agent (called a forwarder in Splunk) that is installed on the endpoint. It is configured to capture the important logs and send them to the SIEM server.
+2. **Syslog**: Syslog is a widely used protocol for collecting data from systems such as web servers and databases and sending it in real time to a centralized destination.
+3. **Manual Upload**: Some SIEM solutions, such as Splunk and ELK, allow users to ingest offline data for quick analysis. Once ingested, the data is normalized and made available for analysis.
+4. **Port Forwarding**: A SIEM can also be configured to listen on a specific port, and the endpoints then send their data to the SIEM instance on that port. 
