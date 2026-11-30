@@ -131,3 +131,4 @@ To explain how a rule works, consider the following event log use cases.
 - **Use Case 1: Event log clearing**: Adversaries often delete logs during the post-exploitation phase to cover their tracks. Event ID 104 is logged every time a user clears the event logs, so a rule can be built on it:    
 
   *Rule*: If the log source is WinEventLog AND the Event ID is 104, trigger an alert Event Log Cleared
+- **Use Case 2: The `whoami` command**
