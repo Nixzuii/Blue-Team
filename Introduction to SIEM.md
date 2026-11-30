@@ -34,6 +34,8 @@ Together, these host-centric and network-centric log sources constantly create n
 
 **Security Information and Event Management (SIEM)** is a security solution that collects logs from various log sources, standardizes them into a consistent format, correlates them, and detects malicious activity using detection rules.
 
+<img width="733" height="729" alt="image" src="https://github.com/user-attachments/assets/6f434582-f940-44bd-bee4-87dbb0c9d574" />
+
 ## Features of SIEM
 
 A **SIEM** not only solves the issues discussed in the previous task but also adds capabilities that strengthen security operations. Some of its core features are:
