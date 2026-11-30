@@ -60,3 +60,14 @@ Assessed individually, these activities look fine, but the SIEM correlates them 
   - Count of events ingested
   - Rules triggered
   - Top domains visited
+
+## Log Sources
+
+Every device in a network generates some kind of log whenever an activity takes place on it, such as a user visiting a website, connecting over SSH, or logging into a workstation. Let's look at what the logs of some common network devices look like.
+
+### Windows Machine
+
+Windows records every event, and these events can be viewed through the Event Viewer. Each type of logged activity is assigned a unique ID, which makes it easier for analysts to examine and track events. To view events on a Windows system, type `Event Viewer` in the search bar. This opens the tool where the different logs are stored and can be browsed, as shown below. Logs from all Windows endpoints are forwarded to the SIEM solution for monitoring and better visibility.
+
+<img width="1914" height="1078" alt="image" src="https://github.com/user-attachments/assets/9abc8d50-06b6-401c-9167-7c4cf1340d9d" />
+
