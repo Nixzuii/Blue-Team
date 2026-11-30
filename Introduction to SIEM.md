@@ -31,3 +31,20 @@ Together, these host-centric and network-centric log sources constantly create n
 - **Limited Context**: Individual logs cannot tell the whole story of an activity. During an incident, the activity on each log source may look harmless on its own, but correlating the logs can reveal a very different picture. For instance, a file access event on a system is generally normal. However, correlating other log sources might show that the file was accessed by a user who reached that machine through lateral movement after compromising another machine in the network.
 - **Limited Analysis**: Log sources produce numerous logs every second, and manually analyzing all of them to spot abnormal activity is nearly impossible for humans. Realistically, analysts will miss many important logs simply because of the sheer volume.
 - **Format Issues**: Different log sources generate logs in different formats. Analysts would need to know every one of them to analyze the logs, which is extremely difficult when a network has numerous log sources.
+
+**Security Information and Event Management (SIEM)** is a security solution that collects logs from various log sources, standardizes them into a consistent format, correlates them, and detects malicious activity using detection rules.
+
+## Features of SIEM
+
+A **SIEM** not only solves the issues discussed in the previous task but also adds capabilities that strengthen security operations. Some of its core features are:
+
+- **Centralized Log Collection**: SIEM gathers logs from all sources (endpoints, servers, firewalls, etc.) and brings them together in one place. The logs are pulled in through lightweight agents or APIs, which removes the need to log in to each machine individually to analyze its logs.
+- **Normalization of Logs**: Raw logs come in different formats and sizes, and a Windows log does not look like a Linux log. Because a SIEM centralizes the logs, it also breaks them down into fields and presents them in one consistent format. Breaking a log into fields for easier understanding is called parsing, and converting logs from various sources into one consistent format is called **normalization**.
+- **Correlation of Logs**: Individual logs are not very useful on their own. A SIEM correlates logs from different sources and finds relationships between them, which helps identify malicious activity by analyzing its pattern. For instance, consider the following activities on a system within a 5-minute window:
+
+  - Haris logs in via VPN from an IP address he has never used before
+  - Haris accesses some documents on a shared drive
+  - Haris executes a PowerShell script
+  - The system makes an outbound network connection
+ 
+Assessed individually, these activities look fine, but the SIEM correlates them and can point to potential data exfiltration resulting from compromised VPN credentials.
