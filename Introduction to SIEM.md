@@ -83,7 +83,7 @@ Linux stores logs for events, errors, warnings, and more. These logs are then in
 Here is a sample of a cron log:
 
 ```bash
-May 28 13:04:20 ebr crond[2843]: /usr/sbin/crond 4.4 dillon's cron daemon, started with loglevel notice
+May 28 13:04:20 ebr crond[2843]: /usr/sbin/crond 4.4 dillons cron daemon, started with loglevel notice
 May 28 13:04:20 ebr crond[2843]: no timestamp found (user root job sys-hourly)
 May 28 13:04:20 ebr crond[2843]: no timestamp found (user root job sys-daily) 
 May 28 13:04:20 ebr crond[2843]: no timestamp found (user root job sys-weekly) 
