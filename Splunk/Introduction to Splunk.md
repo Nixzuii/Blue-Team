@@ -6,6 +6,8 @@ Splunk is one of the leading SIEM solutions on the market. It lets users collect
 
 ## Splunk Fordwarder
 
+<img width="920" height="560" alt="image" src="https://github.com/user-attachments/assets/02f26933-417d-498f-bda9-036a70854401" />
+
 The Splunk Forwarder is a lightweight agent installed on the endpoint to be monitored. Its main task is to collect data and send it to the Splunk instance. Because it uses very few resources, it has minimal impact on the endpoint's performance. Some of the key data sources are:
 
 - **Web servers**: generating web traffic
